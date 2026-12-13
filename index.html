@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicholas Hollman portfolio</title>
+<meta name="claude:search" content="Dark, single-page personal portfolio for a data management and business intelligence analyst. It shows selected analytics projects with results, Tableau, Power BI and Shiny dashboards, SQL data warehouse work, machine learning coursework, work experience, skills, certifications and publications. Also known as a data analyst resume site or BI portfolio.">
+<meta name="description" content="Portfolio of Nicholas Hollman, MS, MPH: data management, BI dashboards, SQL, and machine learning projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: dark ink-blue canvas, amber accent for emphasis, cool blue for data marks. Left-aligned editorial column, mono labels for figures. */
+:root{
+  --bg:#0b1020; --surface:#121a2e; --surface-2:#18223a; --line:#243049;
+  --text:#e8ecf5; --muted:#93a0ba; --accent:#ffb454; --cool:#7aa7ff;
+  --display:"Sora","Segoe UI",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--body);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.2}
+p{margin:0}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:56px 0 8px}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+h2{font-size:clamp(24px,4vw,32px);margin-bottom:8px}
+.lede{color:var(--muted);max-width:62ch;margin-bottom:28px}
+.tag{font:400 12px/1 var(--mono);color:var(--cool);border:1px solid var(--line);border-radius:999px;padding:5px 9px;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;flex-wrap:wrap}
+.nav strong{font:700 15px var(--display)}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px}
+.nav a{color:var(--muted);font-size:14px}
+.nav a:hover{color:var(--text);text-decoration:none}
+</style>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <strong>Nicholas Hollman</strong>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#dashboards">Dashboards</a></li>
+      <li><a href="#data">Analytics</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style>
+.hero{padding:56px 0 24px}
+.hero h1{font-size:clamp(34px,7vw,56px);letter-spacing:-.02em}
+.hero .role{font:500 14px/1.4 var(--mono);color:var(--accent);margin:12px 0 18px}
+.hero p.sum{max-width:64ch;color:#c9d1e3;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 32px}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;border:1px solid var(--line);color:var(--text);font-weight:500;font-size:15px;background:var(--surface)}
+.btn:hover{border-color:var(--accent);text-decoration:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#1a1100;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stat{border-top:2px solid var(--line);padding-top:10px}
+.stat b{display:block;font:500 26px/1.1 var(--mono);color:var(--text)}
+.stat span{font-size:13px;color:var(--muted)}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <h1>Nicholas Hollman, MS, MPH</h1>
+    <p class="role">Data Management Specialist &middot; BI, SQL and analytics &middot; Rochester, MN</p>
+    <p class="sum">I turn vague requests into refined requirements and finished data products: clean datasets, dashboards, and automated reporting. More than five years in data analytics, currently in Education Reporting &amp; Analytics at Mayo Clinic, with an MS in Business Analytics and Data Science and an MPH with a concentration in Biostatistics.</p>
+    <div class="cta">
+      <a class="btn primary" href="resume.pdf">Download resume (PDF)</a>
+      <a class="btn" href="https://github.com/nickdhollman">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/nhollman/">LinkedIn</a>
+      <a class="btn" href="#contact">Contact</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>5+ yrs</b><span>data analytics</span></div>
+      <div class="stat"><b>4.0</b><span>GPA, MS Business Analytics and Data Science (Dec. 2026)</span></div>
+      <div class="stat"><b>15</b><span>peer-reviewed and conference publications</span></div>
+      <div class="stat"><b>BigQuery &middot; Power BI</b><span>daily tools at Mayo Clinic</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px}
+.case{display:grid;gap:24px;margin-bottom:20px}
+@media (min-width:820px){.case.split{grid-template-columns:1.25fr 1fr;align-items:start}}
+.case h3{font-size:20px;margin-bottom:6px}
+.kicker{font:400 12px/1.4 var(--mono);color:var(--muted);margin-bottom:12px}
+.case p+p{margin-top:10px}
+.case .tags{margin-top:14px}
+.facts{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.facts li{padding-left:16px;position:relative;color:#c9d1e3}
+.facts li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:2px;background:var(--accent)}
+.chart{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:18px}
+.chart h4{margin:0 0 14px;font:500 12px/1.3 var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.bar{margin-bottom:14px}
+.bar .lab{display:flex;justify-content:space-between;font-size:14px;margin-bottom:5px}
+.bar .lab b{font:500 14px var(--mono)}
+.track{height:12px;background:#0b1020;border-radius:6px;border:1px solid var(--line);overflow:hidden}
+.fill{height:100%;border-radius:6px 0 0 6px}
+.fill.a{background:var(--cool)}
+.fill.b{background:var(--accent)}
+.stages{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.stages li{display:flex;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#0b1020}
+.stages b{font:500 13px var(--mono);color:var(--accent)}
+.stages span{font-size:14px;color:#c9d1e3}
+.chart .note{font-size:13px;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;font-size:14px}
+</style>
+<main>
+<section id="work">
+  <div class="wrap">
+    <div class="eyebrow">Selected work</div>
+    <h2>Projects with results</h2>
+    <p class="lede">Reporting automation from my current role, plus two Python projects. Coursework is labeled as coursework.</p>
+
+    <article class="card case split">
+      <div>
+        <div class="kicker">At work &middot; Mayo Clinic Education Reporting &amp; Analytics &middot; Nov. 2025 to present</div>
+        <h3>Replacing manual reports with agreed-upon business logic</h3>
+        <ul class="facts">
+          <li>Worked with HR analysts and GME to replace a manual year-end hire trend report (GME-trained hires), whose logic changed every year, with agreed-upon business rules that can be automated in future years.</li>
+          <li>With a senior BI analyst, built an LLM prompt that highlights PDF surveys, replacing an annual manual process and saving GME management hours in future years.</li>
+          <li>Audit work for the ERA team's data warehouse, and reporting focused on MCSGME, using BigQuery SQL, Power BI and SAP Business Objects.</li>
+        </ul>
+        <div class="tags"><span class="tag">BigQuery SQL</span><span class="tag">Power BI</span><span class="tag">SAP Business Objects</span><span class="tag">Requirements gathering</span><span class="tag">LLM prompting</span></div>
+      </div>
+      <div class="chart">
+        <h4>How I approach it</h4>
+        <p style="color:#c9d1e3;font-size:15px">Vague ask &rarr; meetings to refine requirements &rarr; business rules agreed with stakeholders and backed by analysts &rarr; automated data product.</p>
+        <p class="note" style="margin-top:12px">Internal data and reports are not shown on this site.</p>
+      </div>
+    </article>
+
+    <article class="card case split">
+      <div>
+        <div class="kicker">PySport Analytics Cup 2.0 &middot; Python</div>
+        <h3>A reusable pipeline for predicting defensive vulnerability</h3>
+        <p>An end-to-end Python pipeline on SkillCorner's public tracking data from 20 professional matches, built to be rerun rather than run once. Four stages take raw tracking and event files through feasibility checks, feature engineering, modeling and reporting.</p>
+        <ul class="facts">
+          <li>Includes a pipeline script and a requirements file so it can be rerun from scratch, and was tested end to end and for reproducibility in a clean Colab environment.</li>
+          <li>Leakage controls built in: validated identifiers and targets, match-level train, validation and test splits (12, 4 and 4 matches), and leakage-safe preprocessing.</li>
+          <li>Saves tuned models and a metadata file, and reloads them to verify they work.</li>
+          <li>Used it to test whether defensive positioning adds predictive value. It did: held-out PR-AUC rose from 0.6748 to 0.6925 and improved in all 4 test matches. This is a predictive association, not a causal finding.</li>
+        </ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Reproducible pipeline</span><span class="tag">XGBoost</span><span class="tag">SHAP</span><span class="tag">Feature engineering</span></div>
+      </div>
+      <div class="chart" role="img" aria-label="Four pipeline stages: data feasibility, data preparation and feature engineering, model development and evaluation, interpretation and visualization">
+        <h4>Pipeline stages</h4>
+        <ol class="stages">
+          <li><b>01</b><span>Data feasibility</span></li>
+          <li><b>02</b><span>Data preparation and feature engineering</span></li>
+          <li><b>03</b><span>Model development and evaluation</span></li>
+          <li><b>04</b><span>Interpretation and visualization</span></li>
+        </ol>
+        <p class="note">Each stage can run automatically, without opening the notebook. The saved models and metadata feed the final reporting stage.</p>
+      </div>
+    </article>
+
+    <article class="card case split">
+      <div>
+        <div class="kicker">MS BAnDS &middot; Python &middot; NHANES</div>
+        <h3>Predicting cardiovascular mortality with SMOTE</h3>
+        <p>Predicted cardiovascular disease mortality for more than 19,000 U.S. adults, using NHANES survey data linked to National Death Index records (2003 to 2014). Because deaths are far rarer than survivals, I balanced the training data with SMOTE before modeling.</p>
+        <ul class="facts">
+          <li>Used K-means clustering to develop features, then compared logistic regression and decision trees in Python (pandas, scikit-learn, statsmodels).</li>
+          <li>The final decision tree, trained on SMOTE-balanced data, reached 92% precision, 88% recall and an F1 of 0.90.</li>
+          <li>Top predictors: age, diabetes, sex, race and education.</li>
+        </ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">SMOTE</span><span class="tag">Decision trees</span><span class="tag">scikit-learn</span></div>
+        <div class="links"><a href="https://github.com/nickdhollman/MS-BAnDS-Google-Colab">Code</a><a href="https://docs.google.com/document/d/1qz8PEzgpb2dbo9y7xFyYOO1VmNkp9r4b">Report</a><a href="https://docs.google.com/presentation/d/1jr2KmkPBg9OksYZm2xHRPlRrwh7uA-cx">Slides</a></div>
+      </div>
+      <div class="chart" role="img" aria-label="Bar chart of final decision tree: precision 92 percent, recall 88 percent, F1 0.90">
+        <h4>Final decision tree</h4>
+        <div class="bar"><div class="lab"><span>Precision</span><b>92%</b></div><div class="track"><div class="fill b" style="width:92%"></div></div></div>
+        <div class="bar"><div class="lab"><span>Recall</span><b>88%</b></div><div class="track"><div class="fill a" style="width:88%"></div></div></div>
+        <div class="bar"><div class="lab"><span>F1 score</span><b>0.90</b></div><div class="track"><div class="fill a" style="width:90%"></div></div></div>
+        <p class="note">Scale runs from 0 to 100%.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.tile{display:flex;flex-direction:column;gap:10px}
+.tile h3{font-size:17px}
+.tile p{color:#c9d1e3;font-size:15px;flex:1}
+.tile .links{margin-top:0}
+.tile .src{font:400 12px var(--mono);color:var(--muted)}
+</style>
+<section id="dashboards">
+  <div class="wrap">
+    <div class="eyebrow">Business intelligence</div>
+    <h2>Dashboards you can open</h2>
+    <p class="lede">Live Tableau Public and Shiny apps. Open them, filter them, break them.</p>
+    <div class="grid">
+      <article class="card tile">
+        <span class="src">Tableau Public</span>
+        <h3>Zillow housing investment dashboard</h3>
+        <p>Median list prices, listing activity and availability across Oklahoma, Kansas, New Mexico and Colorado, with a budget filter to find cities or counties in a price range.</p>
+        <div class="links"><a href="https://public.tableau.com/views/ZillowHousingInvestmentDashboardRegionalTrendsinOKKSNMCO/ZillowDashboard">Open dashboard</a></div>
+      </article>
+      <article class="card tile">
+        <span class="src">Tableau Public</span>
+        <h3>NIJ recidivism dashboard</h3>
+        <p>Outcomes for over 24,000 formerly incarcerated people, compared by race, gender, age, mental health, substance use, supervision and employment, with an equity focus. Six modular views.</p>
+        <div class="links"><a href="https://public.tableau.com/views/NIJRecidivism/Three-YearRecidivismSummary">Open dashboard</a></div>
+      </article>
+      <article class="card tile">
+        <span class="src">Tableau Public</span>
+        <h3>Baseball hitting and pitching tracker</h3>
+        <p>MLB performance from 1951 to 2023 from the Lahman database: Top 15 HR leaderboard, age versus HR, ERA versus wins and career summary cards.</p>
+        <div class="links"><a href="https://public.tableau.com/views/Hitting_DashBoard/HittingDashBoard">Hitting</a><a href="https://public.tableau.com/views/Pitching_DashBoard/PitchingDashBoard">Pitching</a></div>
+      </article>
+      <article class="card tile">
+        <span class="src">R Shiny</span>
+        <h3>Health outcomes by social determinants</h3>
+        <p>NHANES data on food security, education and income against insurance status, depression risk and diabetes. KPI boxes, age and income filters, and an exportable table.</p>
+        <div class="links"><a href="https://nickdhollman.shinyapps.io/shinydashboard/">Open app</a><a href="https://github.com/nickdhollman/R-Projects/blob/main/app.R">Code</a></div>
+      </article>
+      <article class="card tile">
+        <span class="src">Shiny for Python</span>
+        <h3>U.S. housing market by state</h3>
+        <p>State-level list price, inventory and new listings over time from Zillow Research data. A skill-building project I built by following a public tutorial.</p>
+        <div class="links"><a href="https://nickdhollman.shinyapps.io/us_housing_app/">Open app</a><a href="https://github.com/nickdhollman/Python-Projects/blob/Personal-Projects/app_starting_code.py">Code</a></div>
+      </article>
+      <article class="card tile">
+        <span class="src">ArcGIS Pro &middot; R</span>
+        <h3>Geographically weighted regression of Ames home prices</h3>
+        <p>Location-specific price drivers (adjusted R&sup2; 0.8571). Above-ground living area mattered more in eastern and western Ames, and northeast Ames had the highest predicted prices.</p>
+        <div class="links"><a href="https://github.com/nickdhollman/ArcGIS/blob/main/Geographic_Weighted_Reg_Housing.R">R code</a><a href="https://github.com/nickdhollman/ArcGIS/blob/main/Geo_Weighted_Regress.aprx">ArcGIS project</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="data">
+  <div class="wrap">
+    <div class="eyebrow">Analytics and data projects</div>
+    <h2>Analytics, modeling and data pipelines</h2>
+    <p class="lede">Analytics and machine learning projects, ETL and reusable pipelines, and two SQL data warehouses. The first four are from my MS BAnDS coursework this fall.</p>
+    <div class="grid">
+      <article class="card tile">
+        <span class="src">Coursework &middot; BAN 5753 &middot; Fall 2026</span>
+        <h3>Synthetic labeling study on Yelp reviews</h3>
+        <p>Had Mistral 7B label 1,500 reviews, then read all 61 flagged disagreements and removed 42 bad labels, leaving 1,458 with an audit file recording every removal. Fine-tuned DistilBERT: 86.3% baseline validation accuracy, 87.7% after three epochs.</p>
+        <div class="tags"><span class="tag">LLM labeling</span><span class="tag">DistilBERT</span><span class="tag">Hugging Face</span></div>
+      </article>
+      <article class="card tile">
+        <span class="src">Coursework &middot; BAN 5753 &middot; Fall 2026</span>
+        <h3>RAG librarian for two novels</h3>
+        <p>Question answering over Pride and Prejudice and Les Mis&eacute;rables (10,000+ passages): dense retrieval with FAISS, cross-encoder reranking, and a 4-bit Zephyr 7B that cites passages and declines to answer when the evidence is missing.</p>
+        <div class="tags"><span class="tag">FAISS</span><span class="tag">LangChain</span><span class="tag">Reranking</span></div>
+      </article>
+      <article class="card tile">
+        <span class="src">Coursework &middot; BAN 5753 &middot; Fall 2026</span>
+        <h3>Hotel review sentiment classification</h3>
+        <p>Fine-tuned DeBERTa V3 Small on TripAdvisor reviews across seven one-factor-at-a-time runs. Best run: 95.1% accuracy versus a 90.7% majority-class rule, with negative-class F1 up from 0.700 to 0.756. Several runs only matched the majority rule, so I judged by F1, not accuracy.</p>
+        <div class="tags"><span class="tag">DeBERTa</span><span class="tag">F1 and recall</span><span class="tag">Hyperparameters</span></div>
+      </article>
+      <article class="card tile">
+        <span class="src">Coursework &middot; BAN 5753 &middot; Fall 2026</span>
+        <h3>Ensembles, DuckDB and sequence generation</h3>
+        <p>Random forest, LightGBM and XGBoost comparisons, DuckDB SQL practice, token classification, and fine-tuning a sequence-to-sequence model on financial summaries with LLM-generated synthetic data.</p>
+        <div class="tags"><span class="tag">LightGBM</span><span class="tag">DuckDB</span><span class="tag">Seq2seq</span></div>
+      </article>
+      <article class="card tile">
+        <span class="src">SQL Server &middot; Python</span>
+        <h3>UK road traffic data warehouse</h3>
+        <p>A normalized 3NF database plus a dimensional warehouse for accidents by vehicle, location, driver and weather, with views and OLAP-style queries: ROLLUP, slice, dice, drill-down and top-N.</p>
+        <div class="links"><a href="https://github.com/nickdhollman/SQL_Server_Management_Studio_UKRoad/blob/main/SQL_Queries.sql">Queries</a></div>
+      </article>
+      <article class="card tile">
+        <span class="src">PostgreSQL</span>
+        <h3>Football analytics data warehouse</h3>
+        <p>Star-schema-like design for matches, players, clubs and competitions, with queries for top scorers, assists, market valuations, attendance and club summaries.</p>
+        <div class="links"><a href="https://github.com/nickdhollman/PostgreSQL_Football/blob/main/Football_Warehouse_Queries.sql">Queries</a><a href="https://drive.google.com/file/d/1JgwW1u4_o4DXCFJ-uKNuxbV1_320qT8W/view?usp=drive_link">ER diagram</a></div>
+      </article>
+            <article class="card tile">
+        <span class="src">R &middot; XGBoost</span>
+        <h3>Predicting diabetes risk from BRFSS indicators</h3>
+        <p>Compared regularized logistic regression, KNN, random forest, SVM and XGBoost with cross-validation and grid search. XGBoost won with ROC AUC 0.83 and PR AUC 0.431.</p>
+        <div class="links"><a href="https://github.com/nickdhollman/R-Projects/blob/main/Diabetes_BRFSS_.R">Code</a></div>
+      </article>
+      <article class="card tile">
+        <span class="src">Python &middot; mlxtend</span>
+        <h3>Market basket analysis</h3>
+        <p>Apriori association rules on 459,000+ retail transactions from 10 stores. The top rule, (Perfume, Shampoo) to (Magazine, Toothbrush), had a lift of 21.81.</p>
+        <div class="links"><a href="https://github.com/nickdhollman/MS-BAnDS">Code</a></div>
+      </article>
+    </div>
+    <p class="lede" style="margin-top:20px">More on <a href="https://github.com/nickdhollman">GitHub</a>, including SAS survey-design regressions, the MACE risk score (manuscript in review) and the Tech Layoffs SQL project.</p>
+  </div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 28px 24px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.tl .when{font:400 12px var(--mono);color:var(--muted)}
+.tl h3{font-size:18px;margin:2px 0 2px}
+.tl .org{color:var(--cool);font-size:15px;margin-bottom:8px}
+.tl ul{margin:0;padding-left:18px;color:#c9d1e3}
+.tl li li{padding:0;margin-bottom:6px}
+.tl li li::before{display:none}
+.edu{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:8px}
+.edu .card{padding:16px}
+.edu b{display:block;font-family:var(--display);margin-bottom:2px}
+.edu span{color:var(--muted);font-size:14px}
+</style>
+<section id="experience">
+  <div class="wrap">
+    <div class="eyebrow">Experience</div>
+    <h2>Where I've worked</h2>
+    <ol class="tl" style="margin-top:24px">
+      <li>
+        <div class="when">Nov. 2025 &ndash; present</div>
+        <h3>Data Management Specialist</h3>
+        <div class="org">Education Reporting &amp; Analytics, Mayo Clinic</div>
+        <ul>
+          <li>Audit the Education Reporting &amp; Analytics (ERA) data warehouse and build MCSGME reports with BigQuery SQL, Power BI and SAP Business Objects.</li>
+          <li>Automated a manual year-end hire trend report by agreeing on business logic with GME and HR analysts.</li>
+          <li>Built an LLM prompt with a senior BI analyst that replaced an annual manual PDF survey review.</li>
+        </ul>
+      </li>
+      <li>
+        <div class="when">Jan. 2023 &ndash; Aug. 2025</div>
+        <h3>Statistical Consultant</h3>
+        <div class="org">University of Oklahoma Office for Research Development</div>
+        <ul>
+          <li>Consulted with faculty on 20+ projects a year: analysis plans, complex dataset management and deliverables (manuscripts, posters, reports).</li>
+          <li>Turned the national TQIP surgical database into one-row-per-patient, analysis-ready datasets with Python and DuckDB.</li>
+          <li>Built regression models on national surgical data to identify risk factors for post-operative cardiovascular events, and linked low social cohesion to higher inflammation in older U.S. adults.</li>
+        </ul>
+      </li>
+      <li>
+        <div class="when">Jan. 2022 &ndash; Dec. 2022</div>
+        <h3>Database Manager</h3>
+        <div class="org">University of Oklahoma Hudson College of Public Health</div>
+        <ul>
+          <li>Primary data manager on two federally funded grants: weekly ETL, data quality assurance, and loading into a STAR schema database.</li>
+          <li>Validated weekly REDCap extracts and delivered data quality reports to the project team.</li>
+          <li>Built visualizations from a state SNAP matching program that supported program expansion.</li>
+        </ul>
+      </li>
+      <li>
+        <div class="when">Aug. 2020 &ndash; Dec. 2021</div>
+        <h3>Graduate Research Assistant</h3>
+        <div class="org">University of Oklahoma Hudson College of Public Health</div>
+        <ul>
+          <li>Worked with principal investigators to align statistical analysis plans with data collection, producing publication-ready results, including a study showing a soup kitchen menu redesign raised the nutrient content of meals.</li>
+          <li>Mentored other graduate research assistants on data management best practices, which supported higher study enrollment and more reliable data for a community partner.</li>
+        </ul>
+      </li>
+    </ol>
+    <div class="edu">
+      <div class="card"><b>MS Business Analytics and Data Science</b><span>Oklahoma State University &middot; Graduated Dec. 2026 &middot; GPA 4.0</span></div>
+      <div class="card"><b>MPH, Biostatistics</b><span>University of Oklahoma Health Sciences Center &middot; GPA 4.0</span></div>
+      <div class="card"><b>BS Nutritional Science</b><span>Oklahoma State University &middot; GPA 3.9</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.skills .card{padding:18px}
+.skills h3{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.skills p{color:#c9d1e3;font-size:15px}
+.skills p b{color:var(--text);font-weight:600}
+.skills.core .card{border-color:rgba(255,180,84,.35)}
+h3.sub{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:36px}
+.certs{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+.certs .tag{color:var(--text);padding:7px 11px;font-family:var(--body);font-size:13px}
+</style>
+<section id="skills">
+  <div class="wrap">
+    <div class="eyebrow">Skills</div>
+    <h2>Where I'm strongest</h2>
+    <p class="lede">The tools I use with the most confidence, and where I have used them. Everything else is listed below as coursework and project experience.</p>
+    <div class="skills core" style="margin-top:24px">
+      <div class="card"><h3>SQL</h3><p><b>BigQuery</b> in my current role at Mayo Clinic. <b>SQL Server</b> across my graduate coursework.</p></div>
+      <div class="card"><h3>Dashboarding</h3><p><b>Power BI</b> in my current role. <b>Tableau</b> in my graduate coursework, plus a Tableau Data Analyst certification.</p></div>
+      <div class="card"><h3>Python</h3><p>Ongoing in graduate coursework, and used periodically in my current and previous roles.</p></div>
+      <div class="card"><h3>Data modeling</h3><p><b>Star and snowflake schemas</b> in the education data marts at Mayo Clinic. Two graduate courses in data modeling, covering normalized and dimensional design.</p></div>
+      <div class="card"><h3>SAS and R</h3><p>Used day to day in my previous role as a statistician and data manager.</p></div>
+    </div>
+    <h3 class="sub">Also in my toolkit</h3>
+    <div class="skills" style="margin-top:12px">
+      <div class="card"><h3>Reporting at work</h3><p>SAP Business Objects, requirements gathering, process automation, data quality assurance, REDCap</p></div>
+      <div class="card"><h3>Coursework and projects</h3><p>Snowflake, PostgreSQL, MySQL, DuckDB, MongoDB, Bash, PowerShell, R Shiny, Shiny for Python, ArcGIS Pro</p></div>
+      <div class="card"><h3>Analytics and ML (projects)</h3><p>Regression, XGBoost, LightGBM, random forests, SHAP, NLP, LLM prompting, RAG</p></div>
+    </div>
+    <div class="certs" aria-label="Certifications">
+      <span class="tag">Google Generative AI Leader</span>
+      <span class="tag">Salesforce Certified Tableau Data Analyst</span>
+      <span class="tag">Snowflake SnowPro Associate: Platform</span>
+      <span class="tag">Tableau Desktop Foundations</span>
+      <span class="tag">Certified Entry-Level Python Programmer</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.pubs{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.pubs li{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.pubs .yr{font:400 13px var(--mono);color:var(--muted);padding-top:2px}
+.pubs .t{font-weight:500;color:var(--text)}
+.pubs .j{font-size:14px;color:var(--muted)}
+</style>
+<section id="publications">
+  <div class="wrap">
+    <div class="eyebrow">Publications</div>
+    <h2>Fifteen publications as a statistician and data manager</h2>
+    <p class="lede">Clinical, public health and surgical outcomes research from my consulting work. Links go to the published article where one exists.</p>
+    <ul class="pubs">
+      <li><span class="yr">2026</span><div><div class="t"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Underdocumentation+of+Obesity+in+the+National+Inpatient+Sample">Underdocumentation of Obesity in the National Inpatient Sample</a></div><div class="j">Obesity, 34(2), 329-333</div></div></li>
+      <li><span class="yr">2025</span><div><div class="t"><a href="https://doi.org/10.1186/s13023-025-03870-6">Congenital melanocytic nevi in Bardet-Biedl syndrome</a></div><div class="j">Orphanet Journal of Rare Diseases, 20(1), 462</div></div></li>
+      <li><span class="yr">2025</span><div><div class="t"><a href="https://doi.org/10.1016/j.amjsurg.2025.116713">Predictors of mortality and major complications after colostomy reversal: An analysis of the national surgical quality improvement program database</a></div><div class="j">The American Journal of Surgery, 116713</div></div></li>
+      <li><span class="yr">2025</span><div><div class="t"><a href="https://doi.org/10.1016/j.obpill.2025.100199">Obesity Treatment as a Bridge to Solid Organ Transplantation: A Comparison of Bariatric Surgery to Medical Therapy</a></div><div class="j">Obesity Pillars, 100199</div></div></li>
+      <li><span class="yr">2025</span><div><div class="t"><a href="https://doi.org/10.1016/j.bjps.2025.04.043">Impact of obesity on the outcomes of panniculectomy and abdominoplasty: An ACS-NSQIP analysis</a></div><div class="j">Journal of Plastic, Reconstructive &amp; Aesthetic Surgery, 106, 286-293</div></div></li>
+      <li><span class="yr">2025</span><div><div class="t"><a href="https://doi.org/10.1177/07334648251325623">Linking Social Cohesion to Biological Markers of Aging: Evidence From the National Health and Aging Trends Study</a></div><div class="j">Journal of Applied Gerontology</div></div></li>
+      <li><span class="yr">2025</span><div><div class="t"><a href="https://doi.org/10.1111/jhn.70015">Evaluation of a Trauma-Informed Nutrition Curriculum for Women With Children Living in Transitional Housing</a></div><div class="j">Journal of Human Nutrition and Dietetics, 38(1), e70015</div></div></li>
+      <li><span class="yr">2025</span><div><div class="t"><a href="https://www.jvascsurg.org/article/S0741-5214(24)02261-4/fulltext">Relationship Between Childhood Adversity, Adult Hardships, and Surgery Among Patients With Peripheral Arterial Disease</a></div><div class="j">Journal of Vascular Surgery, 81(4), e12</div></div></li>
+      <li><span class="yr">2024</span><div><div class="t"><a href="https://doi.org/10.7759/cureus.73343">Characteristics and Outcomes of Patients With a Moderate HEART Score</a></div><div class="j">Cureus, 16(11), e73343</div></div></li>
+      <li><span class="yr">2024</span><div><div class="t"><a href="https://doi.org/10.3389/frsle.2024.1401023">Efficacy of a telehealth cognitive behavioral therapy for chronic nightmares in children aged 6-17</a></div><div class="j">Frontiers in Sleep, 3, 1401023</div></div></li>
+      <li><span class="yr">2024</span><div><div class="t"><a href="https://doi.org/10.1007/s40596-024-01933-7">Assaults and Microaggressions Against Psychiatric Residents: Findings from a US Survey</a></div><div class="j">Academic Psychiatry, 48(4), 310-319</div></div></li>
+      <li><span class="yr">2024</span><div><div class="t"><a href="https://doi.org/10.1016/j.jaclp.2024.02.005">A Survey of Consultation Liaison Psychiatrists on the Assessment of Maternal Capacity</a></div><div class="j">Journal of the Academy of Consultation-Liaison Psychiatry, 65(3), 322-324</div></div></li>
+      <li><span class="yr">2023</span><div><div class="t"><a href="https://doi.org/10.3390/nu15204417">Food Is Medicine for Individuals Affected by Homelessness: Findings from a Participatory Soup Kitchen Menu Redesign</a></div><div class="j">Nutrients, 15(20), 4417</div></div></li>
+      <li><span class="yr">2023</span><div><div class="t"><a href="https://doi.org/10.1093/geroni/igad104.3616">Targeting Health-Promoting Activity in Older Adults With Multiple Chronic Conditions and Functional Limitations</a></div><div class="j">Innovation in Aging, 7(Suppl 1), 1126-1127</div></div></li>
+      <li><span class="yr">2021</span><div><div class="t">Veggies for life: Design and evaluation of an adaptive healthy eating curriculum for individuals with physical challenges</div><div class="j">Conference paper, APHA 2021 Annual Meeting and Expo</div></div></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.contact{padding-bottom:64px}
+.contact .card{display:grid;gap:14px;max-width:640px}
+.contact .mail{font:500 18px var(--mono);word-break:break-all}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px}
+</style>
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2>Let's talk about your data</h2>
+    <div class="card" style="margin-top:20px">
+      <p>Questions about a project or my work? Email is the fastest way to reach me.</p>
+      <a class="mail" href="mailto:nickdhollman@gmail.com">nickdhollman@gmail.com</a>
+      <div class="cta" style="margin:0">
+        <a class="btn" href="https://www.linkedin.com/in/nhollman/">LinkedIn</a>
+        <a class="btn" href="https://github.com/nickdhollman">GitHub</a>
+        <a class="btn primary" href="resume.pdf">Resume (PDF)</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Nicholas Hollman, MS, MPH &middot; Rochester, MN</div></footer>
+</body>
+</html>
